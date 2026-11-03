@@ -20,6 +20,7 @@ body {
     font-family: "Anton", Impact, "DejaVu Sans", sans-serif;
     font-weight: normal;
     font-synthesis: none;
+    letter-spacing: 0.03em;
     color: #4A1F2D;
 }
 
@@ -72,6 +73,7 @@ section button {
     transition: background-color 0.2s;
     border: none;
     font-family: inherit;
+    letter-spacing: inherit;
     appearance: none;
 }
 
@@ -115,6 +117,7 @@ header button:hover svg {
 
 #antworten input {
     font-size: 16px;
+    letter-spacing: inherit;
 }
 
 #feedback {
