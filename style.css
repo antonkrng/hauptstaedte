@@ -1,3 +1,11 @@
+@font-face {
+    font-family: "Anton";
+    src: url("fonts/Anton-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
 section {
     display: flex;
     flex-direction: column;
@@ -9,8 +17,9 @@ body {
     flex-direction: column;
     align-items: center;
     background-color: #FFF9F5;
-    font-family: Impact, "DejaVu Sans", sans-serif;
-    font-weight: 900;
+    font-family: "Anton", Impact, "DejaVu Sans", sans-serif;
+    font-weight: normal;
+    font-synthesis: none;
     color: #4A1F2D;
 }
 

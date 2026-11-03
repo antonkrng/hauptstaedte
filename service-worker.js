@@ -17,7 +17,8 @@ const DATEIEN_ZUM_CACHEN = [
     "icons/icon-512.png",
     "icons/icon-maskable-512.png",
     "icons/icon-180.png",
-    "icons/favicon.ico"
+    "icons/favicon.ico",
+    "fonts/Anton-Regular.ttf"
 ];
 
 self.addEventListener("install", function(event) {
