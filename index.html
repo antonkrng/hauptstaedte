@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Haupstädte der Welt</title>
+<title>Hauptstädte der Welt</title>
 <link rel="stylesheet" href="style.css">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/favicon.ico">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
-<meta name="theme-color" content="#1E3A5F">
+<meta name="theme-color" content="#800020">
 </head>
 <body>
 
@@ -23,6 +23,13 @@
 <button id="rekorde">
 <svg width="24" height="24" viewBox="0 0 24 24">
 <path d="M3 20H22V22H3V20ZM4 18V11H7V18H4ZM9 18V6H12V18H9ZM14 18V9H17V18H14ZM19 18V3H22V18H19Z"></path>
+</svg>
+</button>
+
+<button id="info">
+<svg class="linien" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 15c0-2.48 5-2.99 5-6.5a5 4.5 0 0 0-10 0"/>
+<path d="M12 20h.01"/>
 </svg>
 </button>
 </div>
@@ -85,6 +92,23 @@
 <section id="rekorduebersicht">
 <div id="rekorde-liste"></div>
 <button id="zurueck-rekorde" class="zurueck-button">
+<svg width="24" height="24" viewBox="0 0 24 24">
+<path d="M15 18L9 12L15 6" fill="none" stroke="currentColor" stroke-width="2"></path>
+</svg>
+</button>
+</section>
+
+<section id="info-bereich">
+<h2>Über das Spiel</h2>
+<p>Hier steht, worum es in der App geht.</p>
+
+<h2>Ersteller</h2>
+<p>Hier stehst du.</p>
+
+<h2>Quellen</h2>
+<p>Hier kommen Karten und Schrift hin.</p>
+
+<button id="zurueck-info" class="zurueck-button">
 <svg width="24" height="24" viewBox="0 0 24 24">
 <path d="M15 18L9 12L15 6" fill="none" stroke="currentColor" stroke-width="2"></path>
 </svg>

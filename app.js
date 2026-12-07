@@ -35,6 +35,9 @@ const zurueckRekordeButton = document.getElementById("zurueck-rekorde");
 const kartenContainer = document.getElementById("karten-container");
 const karteButton = document.getElementById("karte");
 const kartenQuelle = document.getElementById("karten-quelle");
+const infoButton = document.getElementById("info"); // neu
+const infoBereich = document.getElementById("info-bereich"); // neu
+const zurueckInfoButton = document.getElementById("zurueck-info"); // neu
 
 const kontinentKarten = {
     "Europa": {
@@ -551,6 +554,7 @@ nochmal.addEventListener("click", function() {
 });
 
 rekordeButton.addEventListener("click", function() {
+    infoBereich.style.display = "none"; // neu
     kontinente.style.display = "none";
     quiztypen.style.display = "none";
     modusauswahl.style.display = "none";
@@ -566,7 +570,24 @@ zurueckRekordeButton.addEventListener("click", function() {
     kontinente.style.display = "flex";
 });
 
+infoButton.addEventListener("click", function() { // neu
+    kontinente.style.display = "none";
+    quiztypen.style.display = "none";
+    modusauswahl.style.display = "none";
+    quiz.style.display = "none";
+    ergebnis.style.display = "none";
+    rekorduebersicht.style.display = "none";
+    kartenQuelle.style.display = "none";
+    infoBereich.style.display = "flex";
+});
+
+zurueckInfoButton.addEventListener("click", function() { // neu
+    infoBereich.style.display = "none";
+    kontinente.style.display = "flex";
+});
+
 home.addEventListener("click", function() {
+    infoBereich.style.display = "none"; // neu
     ergebnis.style.display = "none";
     quiz.style.display = "none";
     quiztypen.style.display = "none";

@@ -92,6 +92,19 @@ header button:hover svg {
     fill: #A63D55;
 }
 
+/* neu: Linien-Icon (Info-Button) */
+header svg.linien {
+    fill: none;
+    stroke: #4A1F2D;
+    transition: stroke 0.2s;
+}
+
+/* neu: Hover fuer das Linien-Icon, ueberschreibt die Fuellung von oben */
+header button:hover svg.linien {
+    fill: none;
+    stroke: #A63D55;
+}
+
 #quiztypen {
     display: none;
 }
@@ -158,6 +171,13 @@ header button:hover svg {
 
 #rekorduebersicht {
     display: none;
+}
+
+/* neu: Infobereich */
+#info-bereich {
+    display: none;
+    max-width: 500px;
+    padding: 0 20px;
 }
 
 #rekorde-liste h3 {
