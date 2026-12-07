@@ -293,8 +293,9 @@ section .zurueck-button svg {
 
 @media (max-width: 600px) {
     section button {
-        width: 240px;
-        padding: 14px 30px;
-        font-size: 1.1rem;
+        width: min(85vw, 320px);
+        padding: 20px 30px;
+        font-size: 1.5rem;
+        margin: 8px;
     }
 }
