@@ -284,3 +284,17 @@ section .zurueck-button svg {
     display: none;
   }
 }
+
+@media (hover: hover) {
+    button {
+        cursor: pointer;
+    }
+}
+
+@media (max-width: 600px) {
+    section button {
+        width: 240px;
+        padding: 14px 30px;
+        font-size: 1.1rem;
+    }
+}
