@@ -173,11 +173,14 @@ header button:hover svg.linien {
     display: none;
 }
 
-/* neu: Infobereich */
 #info-bereich {
     display: none;
     max-width: 500px;
     padding: 0 20px;
+}
+
+#info-bereich a {
+    color: #800020;
 }
 
 #rekorde-liste h3 {
